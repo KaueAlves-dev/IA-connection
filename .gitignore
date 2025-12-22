@@ -1,0 +1,5 @@
+lambda_function.zip
+package/
+infra/.terraform
+infra/.terraform.lock.hcl
+infra/terraform.tfstate.backup
